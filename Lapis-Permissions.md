@@ -20,7 +20,7 @@ Now that you have set up your permissions and adjusted their values to suit your
 
 ## Custom permissions
 
-LapisCore permissions also allow you to make your own permissions to increase your options. The extra permissions must have all the same values as the default permissions. 
+LapisCore permissions also allow you to make your own permissions to increase your options. These extra permissions only need to include what is different from the default options, which are listed in the config
 
 As an example, lets say I want to have a afkplus.assistant permission that can set other players AFK. But I will keep all the other settings from the VIP permission. Here is what that would look like.
 
